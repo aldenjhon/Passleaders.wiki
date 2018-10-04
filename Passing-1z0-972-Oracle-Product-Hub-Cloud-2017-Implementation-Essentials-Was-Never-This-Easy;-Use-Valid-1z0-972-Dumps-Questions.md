@@ -16,7 +16,7 @@ Our Free 1z0-972 Exam Questions are designed by professionals and aim to make yo
    
 ### Portable 1z0-972 PDF Dumps
 
-To further elevate your convince and ease with our [Passleader 1z0-972 practice test](https://www.passleaders.com/Oracle-Product-Master-Data-Management-Cloud-cert.html) 1z0-972 Dumps we introduce compatible Oracle Product Hub Cloud 2017 Implementation Essentials PDF Format that can be both downloaded and Printed as per your requirement. Now you won’t have to miss out anything while you away just take Oracle 1z0-972 PDF Dumps with you.
+To further elevate your convince and ease with our [Oracle Product Master Data Management Cloud](https://www.passleaders.com/Oracle-Product-Master-Data-Management-Cloud-cert.html) 1z0-972 Dumps we introduce compatible Oracle Product Hub Cloud 2017 Implementation Essentials PDF Format that can be both downloaded and Printed as per your requirement. Now you won’t have to miss out anything while you away just take Oracle 1z0-972 PDF Dumps with you.
   
 ### Free Updates for 3 Whole Months
 
