@@ -5,7 +5,7 @@ Our DES-4121 Practice Exam Questions train you in a real like environment which 
 
 Once you have gained all the knowledge required to validate for EMC DECS-IE - Implementation Engineer DES-4121 Certification Exam you will pass the exam in one attempt for sure. PassLeaders.com is the best option to prepare to nail PowerEdge Specialist Exam for Implementation Engineer exam in one attempt.  
 
-           ![DES-4121 Passleader braindumps](https://i.imgur.com/H3v4NfX.gif)
+ ![DES-4121 Passleader braindumps](https://i.imgur.com/KGnuM6H.gif)
 
 ### Latest DES-4121 Practice Questions
 
